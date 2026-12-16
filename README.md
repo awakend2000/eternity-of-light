@@ -4,13 +4,14 @@ A fast, static website (plain HTML, CSS and JavaScript, no build step) listing b
 Christian products with Amazon affiliate links (tag `thecryptore02-20`).
 
 ## Files
+The website lives in the `public/` folder.
 - `index.html`: page layout and text
 - `styles.css`: colors and design
 - `products.js`: **the product list.** Edit this to add, remove or change products
 - `app.js`: builds the categories, cards, search and filters from `products.js`
 
 ## Adding a product
-Open `products.js`, copy an existing line and change:
+Open `public/products.js`, copy an existing line and change:
 - `asin`: the 10-character code in the Amazon URL (`amazon.com/dp/XXXXXXXXXX`)
 - `cat`: jewelry, gifts, home, books, devotionals, crafts, kids or apparel
 - `for`: her, him, kids or all
@@ -19,11 +20,9 @@ Open `products.js`, copy an existing line and change:
 
 Your affiliate tag is added to every link automatically.
 
-## Hosting on Cloudflare Pages
-1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**
-2. Pick this repository
-3. Framework preset: **None**. Build command: *(leave empty)*. Build output directory: `/`
-4. **Save and Deploy**. Every push to GitHub then updates the live site automatically.
+## Hosting on Cloudflare
+This repo is connected to a Cloudflare Worker named `eternity-of-light`. `wrangler.jsonc` tells Cloudflare to
+serve the `public/` folder. Every push to GitHub rebuilds and updates the live site automatically.
 
 ## Amazon rules followed
 - Affiliate disclosure at the top and in the footer
