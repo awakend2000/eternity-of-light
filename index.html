@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eternity Of Light | Christian Gifts, Jewelry, Books & More</title>
+  <meta name="description" content="Hand-picked best-selling Christian gifts: cross jewelry, Bible verse decor, devotionals, Bibles, journaling kits, kids' gifts and faith apparel.">
+  <meta property="og:title" content="Eternity Of Light | Faith-Filled Gifts That Shine">
+  <meta property="og:description" content="Hand-picked best-selling Christian gifts, jewelry, books and more.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@400;700;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="disclosure-bar">As an Amazon Associate, Eternity Of Light earns from qualifying purchases. Thank you for supporting this ministry! 💛</div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Eternity Of Light home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="url(#lg)"/><path d="M20 8v24M13 15h14" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB347"/><stop offset="1" stop-color="#E8503A"/></linearGradient></defs></svg>
+        <span>Eternity <em>Of</em> Light</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Shop categories"></nav>
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-rays" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Christian gifts &amp; faith essentials</p>
+        <h1>Faith-filled gifts<br>that <span class="script">shine</span></h1>
+        <p class="hero-sub">Hand-picked from the best-selling Christian products: cross jewelry, Bible verse decor, devotionals, journaling kits and more. Every pick points back to Jesus.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#featured">Shop most-loved</a>
+          <a class="btn btn-ghost" href="#categories">Browse categories</a>
+        </div>
+        <blockquote class="hero-verse">“I am the light of the world. Whoever follows me will never walk in darkness.”<cite>John 8:12</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="wrap section" id="categories">
+      <h2 class="section-title">Shop by category</h2>
+      <div class="cat-grid" id="cat-grid"></div>
+    </section>
+
+    <section class="filters-wrap" aria-label="Filter products">
+      <div class="wrap filters">
+        <div class="chips" id="chips" role="group" aria-label="Who is it for">
+          <button class="chip active" data-for="all">Everyone</button>
+          <button class="chip" data-for="her">For Her</button>
+          <button class="chip" data-for="him">For Him</button>
+          <button class="chip" data-for="kids">For Kids</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">Search products</span>
+          <input id="search" type="search" placeholder="Search gifts, e.g. necklace, devotional…">
+        </label>
+      </div>
+    </section>
+
+    <section class="wrap section" id="featured">
+      <h2 class="section-title">Most-loved right now</h2>
+      <p class="section-sub">The Christian gifts shoppers are choosing most this season.</p>
+      <div class="grid" id="featured-grid"></div>
+    </section>
+
+    <div id="category-sections"></div>
+
+    <p class="wrap no-results" id="no-results" hidden>No products match that search. Try another word, like “cross” or “Bible”.</p>
+
+    <section class="verse-banner">
+      <div class="wrap">
+        <p class="script big">Every good and perfect gift is from above</p>
+        <p class="ref">James 1:17</p>
+      </div>
+    </section>
+
+    <section class="wrap section about" id="about">
+      <div>
+        <h2 class="section-title left">About Eternity Of Light</h2>
+        <p>Eternity Of Light brings the stories of the Bible to life, one moment at a time. Alongside our Bible story videos, we gather the Christian gifts and resources believers love most, so you can bless the people in your life with something that points them to Jesus.</p>
+        <p>We pick products by what's genuinely popular and well-reviewed. When you buy through our links, we may earn a small commission at no extra cost to you, and it helps us keep sharing God's Word.</p>
+        <a class="btn btn-warm" href="https://www.youtube.com/@eternityoflight" target="_blank" rel="noopener">Watch us on YouTube</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-logo">Eternity <em>Of</em> Light</p>
+        <p class="small">“Let your light shine before others.” Matthew 5:16</p>
+      </div>
+      <div class="small">
+        <p><strong>Affiliate disclosure:</strong> Eternity Of Light is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate we earn from qualifying purchases.</p>
+        <p>Product names belong to their owners. Prices and availability are set by Amazon and can change at any time; please check Amazon for current details.</p>
+        <p>© <span id="year"></span> Eternity Of Light</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
