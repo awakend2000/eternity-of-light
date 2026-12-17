@@ -62,6 +62,7 @@
       '<div class="grid">' + PRODUCTS.filter(function (p) { return p.cat === c.id; }).map(card).join("") + "</div></section>"
     );
   });
+  nav.insertAdjacentHTML("beforeend", '<a href="/guides/">Gift Guides</a>');
   document.getElementById("featured-grid").innerHTML = PRODUCTS.filter(function (p) { return p.featured; }).map(card).join("");
 
   // filters
